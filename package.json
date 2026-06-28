@@ -1,0 +1,24 @@
+{
+  "name": "ai-taixiu-md5-pro",
+  "version": "11.0.0",
+  "description": "AI Tài Xỉu MD5 Pro - Tích Hợp Phân Tích 3 Xúc Xắc + Lọc V11",
+  "main": "lc79.js",
+  "type": "module",
+  "scripts": {
+    "start": "node lc79.js",
+    "dev": "node --watch lc79.js"
+  },
+  "keywords": [
+    "fastify",
+    "ai",
+    "taixiu",
+    "md5"
+  ],
+  "author": "by hoàng",
+  "license": "ISC",
+  "dependencies": {
+    "@fastify/cors": "^9.0.0",
+    "fastify": "^4.26.0",
+    "node-fetch": "^3.3.2"
+  }
+}
